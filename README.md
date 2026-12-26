@@ -1,36 +1,57 @@
-![Nikhil Shaji • Engineering through measurement](banner.svg)
+<div align="center">
 
-Mechanical engineer completing an **M.Sc. in Electromobility (ACES) at FAU Erlangen-Nürnberg**. I enjoy building systems that connect real-world measurements, physical engineering and software.
+![Nikhil Shaji — Engineering through measurement](banner.svg)
 
-I am particularly interested in experimental validation, sensing, data acquisition and intelligent systems — with a long-term interest in scientific instrumentation and aerospace research.
+**Mechanical engineer · M.Sc. Electromobility candidate · Builder**
 
-[Connect on LinkedIn](https://www.linkedin.com/in/nikhilshaji/) · Nuremberg, Germany
+[LinkedIn](https://www.linkedin.com/in/nikhilshaji/) &nbsp; • &nbsp; [Repositories](https://github.com/Nikhil-Shaji?tab=repositories) &nbsp; • &nbsp; Nürnberg, Germany
+
+</div>
+
+## 01 / About
+
+I work at the intersection of **physical engineering, experimental validation and software**. I'm completing my M.Sc. in Electromobility (ACES) at FAU Erlangen-Nürnberg, with interests in sensor calibration, data acquisition, battery systems and machine learning. My long-term ambition is to contribute to scientific instrumentation and aerospace research.
+
+## 02 / Selected builds
+
+[![GymLog — native Android workout tracking app](cards/gymlog.svg)](https://github.com/Nikhil-Shaji/GymLog)
+
+[![JobPilot — event-driven Python job discovery workflow](cards/jobpilot.svg)](https://github.com/Nikhil-Shaji/JobPilot)
+
+[![Jobjoss — full-stack application management](cards/jobjoss.svg)](https://github.com/Nikhil-Shaji/Jobjoss)
+
+[![PartJobs — regional job discovery and dashboard](cards/partjobs.svg)](https://github.com/Nikhil-Shaji/partjobs)
+
+[![Organiser — local Ollama edition of LlamaFS](cards/organiser.svg)](https://github.com/Nikhil-Shaji/organiser)
+
+*Projects in development and experimentation. Organiser is a local-model adaptation of LlamaFS, not a claim of original authorship.*
+
+## 03 / Technical toolkit
+
+| Engineering & research | Software & data |
+| :--- | :--- |
+| Sensor calibration · Thermal measurement | Python · MATLAB |
+| NI PXIe · Data acquisition · Signal processing | Kotlin · Android · Jetpack Compose |
+| Electromobility · Battery systems | TypeScript · Next.js · React |
+| Vehicle diagnostics · Experimental validation | SQLite · Streamlit · Flask · FastAPI |
+| Machine learning · Modelling | Playwright · Ollama · Git |
+
+## 04 / Research direction
+
+My Master's project thesis explored direct cutting-tool temperature measurement and Python-based sensor calibration. I'm interested in building reproducible engineering work across:
+
+- **Energy systems:** battery modelling and characterization
+- **Experimental systems:** sensor validation, measurement uncertainty and data acquisition
+- **Scientific computing:** analysis workflows and applied machine learning
+
+These are research interests and future portfolio directions, not claims of completed projects.
 
 ---
 
-### What I work on
+<div align="center">
 
-| Area | Focus |
-| --- | --- |
-| **Experimental engineering** | Sensor calibration, thermal measurement, data acquisition (DAQ), signal processing |
-| **Electromobility** | Battery systems, vehicle diagnostics, sustainable mobility |
-| **Computational methods** | Python, MATLAB, machine learning and modelling |
-| **Software development** | Native Android development with Kotlin, practical tools and iterative testing |
+**Open to Master's thesis opportunities and engineering R&D collaboration.**
 
-### Selected project
+[Let's connect on LinkedIn](https://www.linkedin.com/in/nikhilshaji/)
 
-**[GymLog](https://github.com/Nikhil-Shaji/GymLog)** — *Kotlin · Android · In active development*
-
-A native workout tracking app designed around workout sessions, routines and progress tracking. I'm continuing to improve the app's reliability, data handling and user experience.
-
-### Research & learning
-
-My Master's project thesis focused on temperature sensor calibration and a Python-based measurement workflow for machining tools. At FAU, my coursework includes battery storage systems, machine learning and autonomous systems.
-
-I aim to grow this GitHub into a portfolio of reproducible engineering projects, with clear documentation, tested code and meaningful results.
-
-**Next technical directions:** battery modelling, sensor validation and scientific data analysis. These are interests and planned portfolio topics, not completed repositories.
-
----
-
-*Open to Master's thesis opportunities and engineering R&D collaboration. If our interests overlap, feel free to connect on [LinkedIn](https://www.linkedin.com/in/nikhilshaji/).*
+</div>
